@@ -7,7 +7,8 @@ The goal was to walk through the same process I would use in a production enviro
 
 <img width="1415" height="844" alt="Nw connection troubleshoot" src="https://github.com/user-attachments/assets/0a4b2e25-abfa-4331-a897-4cfa3d042e43" />
 <img width="1419" height="850" alt="Nw toubleshoot test" src="https://github.com/user-attachments/assets/eed3af3d-f946-4b80-b7bb-714be253064a" />
-<img width="1419" height="920" alt="Nw connection monitor" src="https://github.com/user-attachments/assets/b1fbb7a4-9021-448e-a474-80c42c6a7efc" />
+<img width="1419" height="920" alt="Nw connection monitor" src="https://github.com/user-attachments/assets/f484e8fa-027e-45de-a78d-8c6ab2b9dbad" />
+
 
 ## Tools Used
 - Azure Network Watcher  
